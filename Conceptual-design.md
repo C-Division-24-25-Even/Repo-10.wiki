@@ -1,3 +1,6 @@
+|Activity 1                                                             |
+|-----------------------------------------------------------------------|
+
 |  Function from users Perspective|  Functions from designer perspective|
 |---------------------------------|-------------------------------------|
 |It should transfer box from one place to another | Machine should Transfers boxes securely
@@ -30,6 +33,9 @@ Transfer Boxes | Roller | Crank and links arrangement | crank and links arrangem
 Safety Measures | photo electrical sensor | IR sensor | push button and ir sensor | ultrasonic sensor
 control system | Raspberry Pi pico | ardunio | ESP 32 | Ardunio
 Power Source | toy servo Sg90 | 5 V stepper motor | 12V DC motor | 12V DC motor|
+
+|Activity 2|
+|----------|
 
 Function tree
 ![Screenshot 2025-04-20 212144](https://github.com/user-attachments/assets/22f865b5-6af3-476d-b1b3-010319558c2b)
